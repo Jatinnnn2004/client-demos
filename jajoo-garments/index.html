@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jajoo Garments — Wholesale Catalogue &amp; Owner ERP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Global Mode Switcher Bar -->
+  <header class="mode-bar">
+    <div class="mode-brand">
+      <div class="jg-logo">JG</div>
+      <div>
+        <div class="mode-brand-name">Jajoo Garments</div>
+        <div class="mode-brand-sub">Gandhi Nagar, Delhi · Girls' T-Shirt Manufacturer</div>
+      </div>
+    </div>
+
+    <div class="mode-switcher" role="tablist" aria-label="App Mode">
+      <button id="switch-catalogue" class="mode-btn active" type="button">Buyer Catalogue</button>
+      <button id="switch-owner" class="mode-btn" type="button">Owner Panel</button>
+    </div>
+
+    <div id="mode-bar-right" class="mode-bar-right"></div>
+  </header>
+
+  <!-- PART A: BUYER CATALOGUE -->
+  <div id="catalogue-root" class="catalogue-root"></div>
+
+  <!-- PART B: OWNER PANEL -->
+  <div id="owner-root" class="owner-root hidden">
+    <aside class="owner-sidebar" aria-label="Owner Navigation">
+      <div class="owner-sidebar-head">
+        <div class="jg-logo sm">JG</div>
+        <div>
+          <div style="font-weight:700;color:#fff;font-size:14.5px;">Jajoo Garments</div>
+          <div style="font-size:11.5px;color:#94A3B8;">Owner ERP Panel</div>
+        </div>
+      </div>
+      <nav id="owner-nav" class="owner-nav"></nav>
+      <div class="owner-sidebar-foot">
+        <div class="footer-badge">Software by Jatin · Chess Tech</div>
+      </div>
+    </aside>
+
+    <div class="owner-main">
+      <div class="owner-topbar">
+        <div class="owner-search-wrap">
+          <input id="owner-global-search" type="text" class="form-control" placeholder="Order no, buyer shop, city ya design code search karo…" />
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <span id="owner-date-label" class="field-hint" style="font-weight:600;"></span>
+          <button id="btn-owner-new-order" class="btn btn-primary" type="button">+ Naya Order</button>
+        </div>
+      </div>
+      <main id="owner-screen-container" class="owner-screen-container"></main>
+    </div>
+
+    <nav id="owner-mobile-nav" class="owner-mobile-nav"></nav>
+  </div>
+
+  <!-- Slide-Over Drawer (Cart / Order Detail / Buyer Ledger) -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden">
+    <aside class="detail-drawer" role="dialog" aria-modal="true">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-title">Details</h2>
+          <p id="drawer-subtitle" class="drawer-subtitle"></p>
+        </div>
+        <button id="drawer-close-btn" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Center Modal (Design Detail / Add Stock / Confirm) -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-card" class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Details</h3>
+        <button id="modal-close-btn" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Dedicated Print Container -->
+  <div id="print-area" class="print-area"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>

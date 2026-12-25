@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bedi Mobile World — Stock &amp; Billing POS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <!-- Left Sidebar (Desktop) -->
+    <aside class="sidebar" aria-label="Main Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">BM</div>
+        <div class="brand-text">
+          <div id="sidebar-shop-name" class="brand-title">Bedi Mobile World</div>
+          <div id="sidebar-shop-loc" class="brand-sub">Gaffar Market, Karol Bagh</div>
+        </div>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav"></nav>
+
+      <div class="sidebar-footer">
+        <div class="footer-badge">Software by Jatin · Chess Tech</div>
+      </div>
+    </aside>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-wrapper">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="mobile-brand">
+          <div class="brand-mark sm">BM</div>
+          <span class="mobile-title">Bedi Mobile World</span>
+        </div>
+
+        <div class="global-search-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <input
+            id="global-search-input"
+            type="text"
+            class="global-search-input"
+            placeholder="IMEI / model / customer search karo…"
+            autocomplete="off"
+          />
+          <button id="global-search-clear" class="search-clear hidden" type="button" title="Clear">&times;</button>
+          <div id="global-search-results" class="global-search-dropdown hidden"></div>
+        </div>
+
+        <div class="topbar-actions">
+          <div id="topbar-date" class="topbar-date"></div>
+          <div class="owner-chip" title="Owner Account">
+            <span class="owner-dot"></span>
+            <span>Owner</span>
+          </div>
+          <button id="btn-top-new-bill" class="btn btn-primary" type="button">
+            <span>+ Naya Bill</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Active Screen Container -->
+      <main id="screen-container" class="screen-container"></main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Mobile Navigation"></nav>
+  </div>
+
+  <!-- Mobile More Sheet -->
+  <div id="mobile-more-sheet" class="modal-backdrop hidden">
+    <div class="sheet-card">
+      <div class="sheet-header">
+        <h3>More Screens</h3>
+        <button id="close-more-sheet" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="mobile-more-links" class="mobile-more-links"></div>
+      <div class="sheet-footer">Software by Jatin · Chess Tech</div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Detail Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden">
+    <aside id="detail-drawer" class="detail-drawer" role="dialog" aria-modal="true">
+      <div class="drawer-header">
+        <div id="drawer-title-wrap">
+          <h2 id="drawer-title">Details</h2>
+          <p id="drawer-subtitle" class="drawer-subtitle"></p>
+        </div>
+        <button id="drawer-close-btn" class="icon-btn" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Confirm / Action Modal -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-card" class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Confirm</h3>
+        <button id="modal-close-btn" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Dedicated Print Container (Hidden on Screen, Visible on Print) -->
+  <div id="print-area" class="print-area"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jajoo Garments — WhatsApp Catalog Automation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Studio Bar -->
+  <header class="app-topbar">
+    <div class="topbar-left">
+      <div class="brand-badge">JG</div>
+      <div>
+        <div class="topbar-title">Jajoo Garments <span class="topbar-tag">WhatsApp Automation</span></div>
+        <div class="topbar-sub">Gandhi Nagar, Delhi · Girls' T-Shirt Manufacturer</div>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <label class="buyer-sim-label" for="active-buyer-select">Chatting Buyer:</label>
+      <select id="active-buyer-select" class="buyer-sim-select"></select>
+    </div>
+
+    <div class="topbar-right">
+      <span class="badge-credit">Software by Jatin · Chess Tech</span>
+      <button id="btn-reset-demo" class="btn btn-ghost-light btn-sm" type="button">Demo dobara chalao</button>
+    </div>
+  </header>
+
+  <!-- Mobile Panel Switcher -->
+  <div class="mobile-panel-bar">
+    <button id="mob-tab-chat" class="mob-panel-btn active" type="button">WhatsApp Chat</button>
+    <button id="mob-tab-owner" class="mob-panel-btn" type="button">Owner Dashboard</button>
+  </div>
+
+  <!-- Split Workspace: Left WhatsApp Phone Frame + Right Owner Dashboard -->
+  <div class="split-workspace">
+    <!-- LEFT: WHATSAPP CHAT -->
+    <section id="left-chat-pane" class="left-chat-pane" aria-label="WhatsApp Buyer Chat">
+      <div class="phone-frame">
+        <div class="phone-notch">
+          <span class="notch-speaker"></span>
+          <span class="notch-cam"></span>
+        </div>
+
+        <!-- WhatsApp Status & Header -->
+        <div class="wa-header">
+          <div class="wa-avatar">JG</div>
+          <div class="wa-contact-info">
+            <div class="wa-contact-name">
+              <span>Jajoo Garments</span>
+              <svg class="wa-verified" viewBox="0 0 24 24" fill="#25D366" aria-label="Verified Business"><path d="M12 2l2.4 2.1 3.2-.3.9 3.1 2.8 1.6-.9 3.1 1.4 2.9-2.4 2.1-.3 3.2-3.1.9-1.6 2.8-3.1-.9-2.9 1.4-2.1-2.4-3.2-.3-.9-3.1-2.8-1.6.9-3.1L2.2 12l2.4-2.1.3-3.2 3.1-.9L9.6 3l3.1.9L12 2zm-1.1 13.6l5.3-5.3-1.4-1.4-3.9 3.9-1.8-1.8-1.4 1.4 3.2 3.2z"/></svg>
+            </div>
+            <div id="wa-presence" class="wa-presence">online</div>
+          </div>
+          <div class="wa-header-icons" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+        </div>
+
+        <!-- Chat Messages Stream -->
+        <div id="wa-messages" class="wa-messages"></div>
+
+        <!-- Typing Indicator -->
+        <div id="wa-typing" class="wa-typing hidden">
+          <div class="wa-bubble bot typing-bubble">
+            <span class="typing-dot"></span>
+            <span class="typing-dot"></span>
+            <span class="typing-dot"></span>
+          </div>
+        </div>
+
+        <!-- Quick Suggestion Strip -->
+        <div class="wa-quick-strip">
+          <button class="wa-suggest-chip" data-wa-quick="Hi" type="button">Hi</button>
+          <button class="wa-suggest-chip" data-wa-quick="Catalogue Dekho" type="button">Catalogue</button>
+          <button class="wa-suggest-chip" data-wa-quick="Mera Order" type="button">Mera Order</button>
+          <button class="wa-suggest-chip" data-wa-quick="Price batao" type="button">Price</button>
+        </div>
+
+        <!-- Composer -->
+        <form id="wa-composer" class="wa-composer">
+          <input
+            id="wa-text-input"
+            type="text"
+            class="wa-input"
+            placeholder="Message likho (e.g. Hi, M 50, L 50)…"
+            autocomplete="off"
+          />
+          <button id="wa-send-btn" class="wa-send-btn" type="submit" aria-label="Send message">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- RIGHT: OWNER DASHBOARD -->
+    <section id="right-owner-pane" class="right-owner-pane" aria-label="Owner Dashboard">
+      <div class="owner-tabs-bar">
+        <nav id="owner-tabs" class="owner-tabs"></nav>
+      </div>
+      <div id="callback-alerts-area" class="callback-alerts-area"></div>
+      <main id="owner-content" class="owner-content"></main>
+    </section>
+  </div>
+
+  <!-- Slide-over Drawer (Order Detail / Buyer Ledger) -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden">
+    <aside class="detail-drawer" role="dialog" aria-modal="true">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-title">Details</h2>
+          <p id="drawer-subtitle" class="drawer-subtitle"></p>
+        </div>
+        <button id="drawer-close-btn" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Modal (Stock Add / Confirm) -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Action</h3>
+        <button id="modal-close-btn" class="icon-btn" type="button">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Dedicated Print Area -->
+  <div id="print-area" class="print-area"></div>
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
