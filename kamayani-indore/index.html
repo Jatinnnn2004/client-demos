@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamayani — Pure Handloom Maheshwari &amp; Chanderi Sarees, Indore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <div class="brand-crest" aria-hidden="true">K</div>
+        <div>
+          <div class="brand-name">Kamayani</div>
+          <div class="brand-tagline">Pure Handloom Maheshwari &amp; Chanderi &bull; Indore &bull; PAN India Shipping</div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="view-toggle" role="tablist" aria-label="View Switcher">
+          <button id="toggle-customer" class="toggle-pill active" type="button">Customer Website</button>
+          <button id="toggle-owner" class="toggle-pill" type="button">Owner Dashboard</button>
+        </div>
+
+        <button id="btn-open-cart" class="cart-icon-btn" type="button" aria-label="Open Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-btn-label">Cart</span>
+          <span id="cart-badge" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CUSTOMER WEBSITE VIEW -->
+  <main id="customer-view" class="customer-view"></main>
+
+  <!-- OWNER DASHBOARD VIEW -->
+  <main id="owner-view" class="owner-view hidden"></main>
+
+  <!-- Product / How Ordering Works / Bill Modal -->
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div id="modal-card" class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Details</h3>
+        <button id="modal-close-btn" class="icon-close" type="button" aria-label="Close">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Slide-Over Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-title">Your Handloom Cart</h2>
+          <p id="drawer-subtitle" class="drawer-subtitle"></p>
+        </div>
+        <button id="drawer-close-btn" class="icon-close" type="button" aria-label="Close Cart">&times;</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <!-- Print Area (Only Bill Prints) -->
+  <div id="print-area" class="print-area"></div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
