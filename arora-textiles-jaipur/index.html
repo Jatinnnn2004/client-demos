@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arora Textiles, Jaipur — Wholesale Bedsheets &amp; Dohars</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-ivory: #FCF8F1;
+      --bg-sand: #F6EFE2;
+      --bg-card: #FFFFFF;
+      --indigo: #172542;
+      --indigo-deep: #0E172B;
+      --gold: #C89632;
+      --gold-bright: #E4B95B;
+      --gold-soft: #FBF2D8;
+      --terracotta: #B8472F;
+      --teal: #0F766E;
+      --teal-soft: #CCFBF1;
+      --ink: #1A1C23;
+      --ink-muted: #5F6472;
+      --border: rgba(23, 37, 66, 0.11);
+      --green: #15803D;
+      --green-soft: #DCFCE7;
+      --amber: #B45309;
+      --amber-soft: #FEF3C7;
+      --blue: #1D4ED8;
+      --blue-soft: #DBEAFE;
+      --purple: #6D28D9;
+      --purple-soft: #EDE9FE;
+      --red: #B91C1C;
+      --red-soft: #FEE2E2;
+      --radius: 18px;
+      --radius-sm: 10px;
+      --shadow: 0 6px 24px rgba(14, 23, 43, 0.06), 0 1px 3px rgba(14, 23, 43, 0.04);
+      --shadow-lg: 0 22px 48px rgba(14, 23, 43, 0.16);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-ivory);
+      color: var(--ink);
+      font-size: 14px;
+      line-height: 1.55;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .brand-title, .hero-title, .kpi-val, .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    button, input, select, textarea { font-family: inherit; font-size: inherit; }
+    .hidden { display: none !important; }
+
+    /* Keyframe Animations */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes spinMandala {
+      from { transform: translateY(-50%) rotate(0deg); }
+      to { transform: translateY(-50%) rotate(360deg); }
+    }
+    @keyframes floatCenter {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-10px) rotate(1deg); }
+    }
+    @keyframes floatSideL {
+      0%, 100% { transform: translateY(2px) rotate(-8deg) scale(0.84); }
+      50% { transform: translateY(-7px) rotate(-5deg) scale(0.84); }
+    }
+    @keyframes floatSideR {
+      0%, 100% { transform: translateY(-3px) rotate(8deg) scale(0.84); }
+      50% { transform: translateY(7px) rotate(11deg) scale(0.84); }
+    }
+    @keyframes marqueeRun {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes sheenSweep {
+      0% { transform: translateX(-140%) skewX(-20deg); }
+      100% { transform: translateX(240%) skewX(-20deg); }
+    }
+    @keyframes statusPop {
+      0% { transform: scale(0.82); opacity: 0.6; }
+      60% { transform: scale(1.08); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes modalPop {
+      from { opacity: 0; transform: scale(0.94) translateY(8px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    @keyframes drawerIn {
+      from { opacity: 0; transform: translateX(36px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes newRowGlow {
+      0% { background-color: #FEF3C7; }
+      100% { background-color: transparent; }
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: rgba(14, 23, 43, 0.96);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      color: #FCF8F1;
+      border-bottom: 2px solid var(--gold);
+      box-shadow: 0 8px 28px rgba(14, 23, 43, 0.22);
+    }
+
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 11px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand-wrap { display: flex; align-items: center; gap: 12px; }
+    .brand-seal {
+      width: 42px; height: 42px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--gold-bright), #9B6F18);
+      color: var(--indigo-deep);
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700; font-size: 20px;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 14px rgba(200, 150, 50, 0.4);
+      flex-shrink: 0;
+    }
+    .brand-title { font-size: 24px; font-weight: 700; line-height: 1.05; color: #FCF8F1; }
+    .brand-sub { font-size: 11.5px; color: #E2D5B8; margin-top: 2px; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 10px; }
+    .view-switcher {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(200, 150, 50, 0.45);
+      padding: 4px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+    .switch-btn {
+      border: none; background: transparent; color: #E2D5B8;
+      padding: 7px 16px; border-radius: 999px; font-weight: 600; font-size: 13px;
+      cursor: pointer; transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1); white-space: nowrap;
+    }
+    .switch-btn.active {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--indigo-deep); font-weight: 700;
+      box-shadow: 0 3px 12px rgba(200, 150, 50, 0.42);
+    }
+
+    .cart-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid rgba(200, 150, 50, 0.55);
+      background: rgba(255, 255, 255, 0.1);
+      color: #FCF8F1; padding: 8px 14px; border-radius: 999px; font-weight: 600; cursor: pointer;
+      transition: background 0.15s;
+    }
+    .cart-btn:hover { background: rgba(255, 255, 255, 0.2); }
+    .cart-btn svg { width: 17px; height: 17px; }
+    .cart-count {
+      background: var(--gold-bright); color: var(--indigo-deep);
+      font-weight: 800; font-size: 11.5px; min-width: 22px; height: 22px;
+      padding: 0 6px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center;
+    }
+
+    .container { max-width: 1320px; margin: 0 auto; padding: 0 22px; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(228, 185, 91, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(184, 71, 47, 0.24) 0%, transparent 42%),
+        linear-gradient(135deg, #0E172B 0%, #172542 55%, #1E2E52 100%);
+      color: #FCF8F1;
+      padding: 42px 0 46px;
+    }
+    .hero-mandala {
+      position: absolute; right: 3%; top: 50%; opacity: 0.11; pointer-events: none;
+      animation: spinMandala 65s linear infinite;
+    }
+    .hero-grid {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 13px; border-radius: 999px;
+      background: rgba(200, 150, 50, 0.16); border: 1px solid rgba(228, 185, 91, 0.45);
+      color: #FDE68A; font-size: 11.5px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .hero-title { margin: 12px 0 10px; font-size: clamp(30px, 3.8vw, 46px); font-weight: 700; line-height: 1.1; }
+    .hero-sub { margin: 0 0 22px; color: #D5DCEF; font-size: 15px; max-width: 560px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 22px; }
+    .hero-stats { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-stat-box {
+      background: rgba(255, 255, 255, 0.07); backdrop-filter: blur(8px);
+      border: 1px solid rgba(200, 150, 50, 0.35); border-radius: 14px; padding: 10px 15px; min-width: 130px;
+    }
+    .hero-stat-num { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 700; color: #FDE68A; }
+    .hero-stat-lbl { font-size: 11px; color: #CBD5E1; }
+
+    .hero-stage { position: relative; height: 270px; display: flex; align-items: center; justify-content: center; }
+    .stage-L { position: absolute; left: 4px; top: 44px; animation: floatSideL 5.5s ease-in-out infinite; opacity: 0.88; }
+    .stage-R { position: absolute; right: 4px; top: 40px; animation: floatSideR 5.2s ease-in-out infinite; opacity: 0.88; }
+    .stage-C { position: relative; z-index: 3; animation: floatCenter 4.4s ease-in-out infinite; }
+    .stage-badge {
+      position: absolute; bottom: 4px; z-index: 4;
+      background: #FCF8F1; color: var(--indigo-deep); font-size: 12px; font-weight: 700;
+      padding: 6px 16px; border-radius: 999px; border: 1px solid var(--gold);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+    }
+
+    /* Marquee */
+    .marquee-bar {
+      background: linear-gradient(90deg, #C89632, #E4B95B, #C89632);
+      color: var(--indigo-deep); overflow: hidden; padding: 8px 0;
+      border-bottom: 1px solid rgba(14, 23, 43, 0.16);
+    }
+    .marquee-track {
+      display: flex; width: max-content; gap: 40px;
+      font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+      animation: marqueeRun 26s linear infinite;
+    }
+
+    /* Buttons */
+    .btn {
+      position: relative; overflow: hidden;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 1px solid transparent; border-radius: var(--radius-sm);
+      padding: 9px 17px; font-weight: 600; font-size: 13.5px; cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.18s ease, background 0.18s ease; white-space: nowrap;
+    }
+    .btn:active:not(:disabled) { transform: scale(0.97); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-sm { padding: 6px 12px; font-size: 12.5px; border-radius: 8px; }
+    .btn-xs { padding: 4px 9px; font-size: 11.5px; border-radius: 7px; }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--indigo), var(--indigo-deep));
+      color: #FCF8F1; box-shadow: 0 4px 14px rgba(23, 37, 66, 0.25);
+    }
+    .btn-primary:hover:not(:disabled) { box-shadow: 0 6px 20px rgba(23, 37, 43, 0.36); transform: translateY(-1px); }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--indigo-deep); font-weight: 700; box-shadow: 0 4px 16px rgba(200, 150, 50, 0.35);
+    }
+    .btn-gold::after {
+      content: ''; position: absolute; top: 0; left: 0; width: 42%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+      transform: translateX(-140%) skewX(-20deg);
+    }
+    .btn-gold:hover::after { animation: sheenSweep 0.7s ease; }
+
+    .btn-outline-light { background: rgba(255, 255, 255, 0.1); color: #FCF8F1; border-color: rgba(255, 255, 255, 0.38); }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.2); }
+    .btn-outline { background: #FFFFFF; color: var(--ink); border-color: var(--border); }
+    .btn-outline:hover { background: var(--bg-sand); border-color: var(--indigo); }
+
+    /* Sections & Filter */
+    .section-head { text-align: center; margin: 34px 0 22px; }
+    .section-eyebrow { font-size: 11.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--terracotta); }
+    .section-title { margin: 4px 0; font-size: 32px; font-weight: 700; color: var(--indigo-deep); }
+
+    .filter-card {
+      background: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 15px 18px; margin-bottom: 22px; box-shadow: var(--shadow);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .chips-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip-btn {
+      border: 1px solid var(--border); background: var(--bg-ivory); color: var(--ink-muted);
+      padding: 7px 15px; border-radius: 999px; font-size: 12.5px; font-weight: 600; cursor: pointer; transition: all 0.16s;
+    }
+    .chip-btn:hover { border-color: var(--indigo); color: var(--indigo); }
+    .chip-btn.active { background: var(--indigo); border-color: var(--indigo); color: #FCF8F1; box-shadow: 0 3px 10px rgba(23, 37, 66, 0.25); }
+
+    .search-box { position: relative; min-width: 240px; flex: 1; max-width: 340px; }
+    .search-box svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--ink-muted); pointer-events: none; }
+    .search-box .form-control { padding-left: 36px; }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; padding-bottom: 44px;
+    }
+    .product-card {
+      background: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      animation: fadeUp 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: rgba(200, 150, 50, 0.65); }
+
+    .art-stage {
+      position: relative; height: 190px; padding: 14px;
+      display: flex; align-items: center; justify-content: center;
+      border-bottom: 3px solid var(--gold); overflow: hidden; cursor: pointer;
+    }
+    .art-stage::before {
+      content: ''; position: absolute; inset: 8px; border: 1px dashed rgba(255, 255, 255, 0.34);
+      border-radius: 10px; pointer-events: none;
+    }
+    .art-svg-wrap { position: relative; z-index: 2; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+    .product-card:hover .art-svg-wrap { transform: scale(1.06) translateY(-2px); }
+
+    .art-sheen {
+      position: absolute; top: 0; left: 0; width: 42%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+      transform: translateX(-140%) skewX(-20deg); pointer-events: none; z-index: 3;
+    }
+    .product-card:hover .art-sheen { animation: sheenSweep 0.85s ease; }
+
+    .code-tag {
+      position: absolute; top: 11px; left: 11px; z-index: 4;
+      background: rgba(14, 23, 43, 0.78); color: #FDE68A; border: 1px solid rgba(200, 150, 50, 0.45);
+      font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 7px;
+    }
+    .stock-pill-top { position: absolute; top: 11px; right: 11px; z-index: 4; }
+
+    .card-body { padding: 15px 16px 16px; display: flex; flex-direction: column; flex: 1; gap: 7px; }
+    .card-cat { font-size: 11.5px; font-weight: 700; color: var(--terracotta); text-transform: uppercase; letter-spacing: 0.05em; }
+    .card-name { margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--indigo-deep); line-height: 1.2; }
+    .card-fabric { font-size: 12px; color: var(--ink-muted); }
+    .card-price-row { display: flex; justify-content: space-between; align-items: center; margin-top: 2px; }
+    .price-val { font-size: 19px; font-weight: 800; color: var(--indigo-deep); }
+    .moq-tag { font-size: 11.5px; font-weight: 700; color: var(--amber); background: var(--amber-soft); padding: 2px 8px; border-radius: 999px; }
+
+    .card-foot {
+      margin-top: auto; padding-top: 10px; border-top: 1px dashed rgba(23, 37, 66, 0.14);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+
+    .stepper {
+      display: inline-flex; align-items: center; border: 1px solid rgba(23, 37, 66, 0.2);
+      border-radius: 9px; overflow: hidden; background: var(--bg-ivory);
+    }
+    .step-btn { border: none; background: transparent; width: 28px; height: 31px; font-weight: 700; cursor: pointer; color: var(--indigo-deep); }
+    .step-btn:hover { background: var(--gold-soft); }
+    .step-input {
+      width: 44px; height: 31px; border: none; border-left: 1px solid rgba(23, 37, 66, 0.1);
+      border-right: 1px solid rgba(23, 37, 66, 0.1); background: #FFFFFF; text-align: center; font-weight: 700; outline: none;
+    }
+
+    .warn-line { font-size: 11.5px; color: var(--red); font-weight: 600; min-height: 16px; }
+
+    /* Craft & Footer */
+    .craft-band { background: var(--bg-sand); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 42px 0; }
+    .craft-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .craft-card { background: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); transition: transform 0.2s; }
+    .craft-card:hover { transform: translateY(-4px); border-color: var(--gold); }
+    .footer-band { background: var(--indigo-deep); color: #E2D5B8; border-top: 3px solid var(--gold); padding: 26px 0; }
+
+    /* Owner Dashboard */
+    .owner-section { padding: 26px 0 64px; animation: fadeUp 0.25s ease-out; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-bottom: 22px; }
+    .kpi-card {
+      background: #FFFFFF; border: 1px solid var(--border); border-top: 3px solid var(--indigo);
+      border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); transition: transform 0.16s;
+    }
+    .kpi-card:hover { transform: translateY(-2px); }
+    .kpi-card.gold { border-top-color: var(--gold); }
+    .kpi-card.amber { border-top-color: var(--amber); }
+    .kpi-card.red { border-top-color: var(--red); }
+    .kpi-lbl { font-size: 12.5px; font-weight: 600; color: var(--ink-muted); }
+    .kpi-val { font-size: 30px; font-weight: 700; color: var(--indigo-deep); margin: 4px 0; }
+    .kpi-sub { font-size: 12px; color: var(--ink-muted); }
+
+    .panel {
+      background: #FFFFFF; border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; box-shadow: var(--shadow); margin-bottom: 22px;
+    }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+    .panel-title { margin: 0; font-size: 22px; font-weight: 700; color: var(--indigo-deep); }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th {
+      text-align: left; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+      color: var(--ink-muted); background: var(--bg-ivory); padding: 11px 10px; border-bottom: 1px solid var(--border); white-space: nowrap;
+    }
+    td { padding: 12px 10px; border-bottom: 1px solid rgba(23, 37, 66, 0.06); vertical-align: middle; font-size: 13px; }
+    tr.new-row { animation: newRowGlow 2.4s ease; }
+
+    /* Badges */
+    .badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+    .badge-pop { animation: statusPop 0.35s cubic-bezier(0.16, 1, 0.3, 1); }
+    .badge-new { background: var(--amber-soft); color: var(--amber); }
+    .badge-confirmed { background: var(--blue-soft); color: var(--blue); }
+    .badge-packed { background: var(--purple-soft); color: var(--purple); }
+    .badge-dispatched { background: var(--teal-soft); color: var(--teal); }
+    .badge-delivered { background: var(--green-soft); color: var(--green); }
+    .badge-red { background: var(--red-soft); color: var(--red); }
+    .badge-green { background: var(--green-soft); color: var(--green); }
+
+    .status-flow-wrap { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+    .flow-btn {
+      border: 1px solid var(--border); background: var(--bg-ivory); color: var(--ink-muted);
+      font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; cursor: pointer; transition: all 0.14s;
+    }
+    .flow-btn:hover:not(:disabled) { border-color: var(--indigo); color: var(--indigo); }
+    .flow-btn.current { background: var(--indigo); border-color: var(--indigo); color: #FCF8F1; }
+
+    /* Forms */
+    .form-control {
+      width: 100%; padding: 9px 12px; border: 1px solid rgba(23, 37, 66, 0.18); border-radius: var(--radius-sm);
+      background: #FFFFFF; color: var(--ink); outline: none; transition: border-color 0.15s, box-shadow 0.15s;
+    }
+    .form-control:focus { border-color: var(--indigo); box-shadow: 0 0 0 3px rgba(23, 37, 66, 0.12); }
+    .form-control.invalid { border-color: var(--red); }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .form-group { display: flex; flex-direction: column; gap: 4px; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-label { font-size: 12.5px; font-weight: 600; }
+    .field-error { font-size: 11.5px; color: var(--red); font-weight: 600; }
+
+    /* Modal & Drawer */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(14, 23, 43, 0.6); backdrop-filter: blur(4px);
+      z-index: 60; display: flex; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-card {
+      width: 100%; max-width: 640px; max-height: 90vh; background: #FFFFFF; border-radius: 20px;
+      border: 1px solid rgba(200, 150, 50, 0.45); box-shadow: var(--shadow-lg);
+      display: flex; flex-direction: column; overflow: hidden; animation: modalPop 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .modal-header { padding: 15px 20px; background: var(--bg-ivory); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .modal-header h3 { margin: 0; font-size: 22px; color: var(--indigo-deep); }
+    .modal-body { padding: 20px; overflow-y: auto; flex: 1; }
+    .modal-footer { padding: 13px 20px; background: var(--bg-ivory); border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 10px; }
+
+    .drawer-backdrop {
+      position: fixed; inset: 0; background: rgba(14, 23, 43, 0.56); backdrop-filter: blur(4px);
+      z-index: 65; display: flex; justify-content: flex-end;
+    }
+    .drawer {
+      width: 100%; max-width: 470px; background: #FFFFFF; height: 100%;
+      display: flex; flex-direction: column; box-shadow: -10px 0 38px rgba(14, 23, 43, 0.24);
+      animation: drawerIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drawer-header { padding: 16px 20px; background: var(--bg-ivory); border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .drawer-header h2 { margin: 0; font-size: 22px; color: var(--indigo-deep); }
+    .drawer-body { padding: 18px 20px; overflow-y: auto; flex: 1; }
+
+    .icon-close { border: none; background: rgba(23, 37, 66, 0.08); color: var(--indigo-deep); width: 32px; height: 32px; border-radius: 9px; font-size: 20px; cursor: pointer; }
+    .icon-close:hover { background: rgba(23, 37, 66, 0.16); }
+
+    .bill-paper { background: #FFFFFF; border: 1px solid rgba(23, 37, 66, 0.25); border-radius: 14px; padding: 20px; }
+    .bill-header { text-align: center; border-bottom: 2px dashed rgba(200, 150, 50, 0.7); padding-bottom: 12px; margin-bottom: 12px; }
+
+    .toast-container { position: fixed; bottom: 20px; right: 20px; z-index: 90; display: flex; flex-direction: column; gap: 8px; }
+    .toast { background: var(--indigo-deep); color: #FCF8F1; padding: 12px 16px; border-radius: 12px; font-weight: 600; border-left: 4px solid var(--gold); box-shadow: var(--shadow-lg); animation: modalPop 0.2s ease-out; }
+    .toast.error { border-left-color: #EF4444; }
+    .toast.success { border-left-color: #22C55E; }
+
+    .print-area { display: none; }
+    @media print {
+      body * { visibility: hidden !important; }
+      #print-area, #print-area * { visibility: visible !important; }
+      #print-area { display: block !important; position: absolute; left: 0; top: 0; width: 100%; padding: 20px; background: #FFFFFF; }
+    }
+
+    @media (max-width: 1120px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-stage { height: 220px; }
+      .product-grid, .craft-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 780px) {
+      .topbar-inner { flex-wrap: wrap; padding: 10px 14px; }
+      .brand-sub { display: none; }
+      .topbar-actions { width: 100%; justify-content: space-between; }
+      .switch-btn { padding: 6px 11px; font-size: 12px; }
+      .container { padding: 0 14px; }
+      .hero-stage { display: none; }
+      .product-grid, .craft-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+      .kpi-grid, .form-grid { grid-template-columns: 1fr; }
+      .art-stage { height: 150px; }
+      .card-foot { flex-direction: column; align-items: stretch; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <div class="brand-seal" aria-hidden="true">AT</div>
+        <div>
+          <div class="brand-title">Arora Textiles, Jaipur</div>
+          <div class="brand-sub">Wholesale Jaipuri Bedsheets &amp; Mulmul Dohars &bull; Sanganeri Craft</div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="view-switcher" role="tablist">
+          <button id="tab-customer" class="switch-btn active" type="button">Retailer Website</button>
+          <button id="tab-owner" class="switch-btn" type="button">Owner Dashboard</button>
+        </div>
+
+        <button id="btn-open-cart" class="cart-btn" type="button" aria-label="Open Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>Cart</span>
+          <span id="cart-badge" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="customer-view"></main>
+  <main id="owner-view" class="owner-section hidden"></main>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-title">Details</h3>
+        <button id="modal-close" class="icon-close" type="button">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop hidden">
+    <aside class="drawer" role="dialog" aria-modal="true">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawer-title">Order Cart</h2>
+          <p id="drawer-sub" style="margin:2px 0 0;font-size:12.5px;color:var(--ink-muted);"></p>
+        </div>
+        <button id="drawer-close" class="icon-close" type="button">&times;</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+    </aside>
+  </div>
+
+  <div id="print-area" class="print-area"></div>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      function pad2(n) { return String(n).padStart(2, '0'); }
+      function toISO(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+      function daysAgo(days) { var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() - days); return toISO(d); }
+      function fmtDate(iso) { if (!iso) return '-'; var p = iso.split('-').map(Number); var d = new Date(p[0], p[1] - 1, p[2]); return pad2(d.getDate()) + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
+      function fmtINR(n) { var v = Math.round(Number(n) || 0); return (v < 0 ? '-' : '') + '₹' + Math.abs(v).toLocaleString('en-IN'); }
+      function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+      var TODAY = daysAgo(0);
+      var STATUS_FLOW = ['New Order', 'Confirmed', 'Packed', 'Dispatched', 'Delivered'];
+
+      var state = {
+        products: [
+          { code: 'AT-BS-101', name: 'Gulnaar Bedsheet', category: 'Bedsheet', fabric: '100% Pure Jaipur Cotton · 210 TC', motif: 'Rose & Terracotta Sanganeri', price: 649, moq: 10, stock: 240, c1: '#A8324A', c2: '#6B182B', accent: '#E8C568' },
+          { code: 'AT-BS-102', name: 'Morpankh Bedsheet', category: 'Bedsheet', fabric: 'Combed Cotton · 240 TC King', motif: 'Peacock Teal & Indigo', price: 549, moq: 10, stock: 180, c1: '#0F766E', c2: '#134E4A', accent: '#F2D279' },
+          { code: 'AT-BS-103', name: 'Rajwadi Jaipuri Bedsheet', category: 'Bedsheet', fabric: 'Bagru Handblock Cotton · 220 TC', motif: 'Royal Maroon & Gold', price: 749, moq: 10, stock: 150, c1: '#7B1E2B', c2: '#480D15', accent: '#E5C158' },
+          { code: 'AT-BS-104', name: 'Chandan Floral Bedsheet', category: 'Bedsheet', fabric: 'Soft Percale Cotton · 200 TC', motif: 'Sandalwood & Sage', price: 599, moq: 10, stock: 85, c1: '#B07D3C', c2: '#754F1D', accent: '#FDF1D6' },
+          { code: 'AT-BS-105', name: 'Mughal Jaali Bedsheet', category: 'Bedsheet', fabric: 'Export Cotton · 260 TC', motif: 'Cobalt & Ivory', price: 849, moq: 10, stock: 130, c1: '#1E3A8A', c2: '#112255', accent: '#E4B95B' },
+          { code: 'AT-DH-201', name: 'Kesariya Dohar', category: 'Dohar', fabric: '3-Layer Mulmul Cotton Dohar', motif: 'Saffron & Marigold', price: 799, moq: 10, stock: 165, c1: '#D97706', c2: '#92400E', accent: '#FEF3C7' },
+          { code: 'AT-DH-202', name: 'Neel Kamal Dohar', category: 'Dohar', fabric: 'Reversible Handblock Mulmul', motif: 'Midnight Indigo & Lotus', price: 1099, moq: 10, stock: 120, c1: '#172542', c2: '#0B1324', accent: '#E4B95B' },
+          { code: 'AT-DH-203', name: 'Sanganeri Bagh Dohar', category: 'Dohar', fabric: 'Pure Cotton AC Dohar', motif: 'Emerald & Antique Gold', price: 899, moq: 10, stock: 72, c1: '#15803D', c2: '#0B4621', accent: '#FDE68A' }
+        ],
+        orders: [
+          {
+            orderNo: 'AT-ORD-005', date: daysAgo(1), retailerName: 'Patel Saree Centre', mobile: '9825011223', city: 'Ahmedabad',
+            address: 'Relief Road, Ahmedabad', items: [{ code: 'AT-DH-202', name: 'Neel Kamal Dohar', qty: 15, rate: 1099, amount: 16485 }],
+            qtyTotal: 15, itemLabel: '15 pcs Neel Kamal Dohar', amount: 16485, advance: 8000, balance: 8485, status: 'Packed', isNew: false, statusAnimated: false
+          },
+          {
+            orderNo: 'AT-ORD-004', date: daysAgo(2), retailerName: 'Khan Furnishing', mobile: '9849022334', city: 'Hyderabad',
+            address: 'Abids Main Road, Hyderabad', items: [{ code: 'AT-BS-102', name: 'Morpankh Bedsheet', qty: 20, rate: 549, amount: 10980 }],
+            qtyTotal: 20, itemLabel: '20 pcs Morpankh Bedsheet', amount: 10980, advance: 0, balance: 10980, status: 'Confirmed', isNew: false, statusAnimated: false
+          },
+          {
+            orderNo: 'AT-ORD-003', date: TODAY, retailerName: 'Verma Textiles', mobile: '9826033445', city: 'Indore',
+            address: 'Rajwada Cloth Market, Indore', items: [{ code: 'AT-DH-201', name: 'Kesariya Dohar', qty: 15, rate: 799, amount: 11985 }],
+            qtyTotal: 15, itemLabel: '15 pcs Kesariya Dohar', amount: 11985, advance: 5000, balance: 6985, status: 'New Order', isNew: false, statusAnimated: false
+          },
+          {
+            orderNo: 'AT-ORD-002', date: daysAgo(3), retailerName: 'Mehta Handloom Emporium', mobile: '9811044556', city: 'Delhi',
+            address: 'Chandni Chowk, Delhi', items: [{ code: 'AT-BS-103', name: 'Rajwadi Jaipuri Bedsheet', qty: 25, rate: 749, amount: 18725 }],
+            qtyTotal: 25, itemLabel: '25 pcs Rajwadi Jaipuri Bedsheet', amount: 18725, advance: 18725, balance: 0, status: 'Dispatched', isNew: false, statusAnimated: false
+          },
+          {
+            orderNo: 'AT-ORD-001', date: daysAgo(5), retailerName: 'Surya Home Decor', mobile: '9822055667', city: 'Pune',
+            address: 'Laxmi Road, Pune', items: [{ code: 'AT-DH-203', name: 'Sanganeri Bagh Dohar', qty: 10, rate: 899, amount: 8990 }],
+            qtyTotal: 10, itemLabel: '10 pcs Sanganeri Bagh Dohar', amount: 8990, advance: 8990, balance: 0, status: 'Delivered', isNew: false, statusAnimated: false
+          }
+        ],
+        nextOrderSeq: 6
+      };
+
+      var ui = {
+        view: 'customer',
+        catFilter: 'All',
+        searchProduct: '',
+        cardQty: {},
+        cart: [],
+        drawerMode: 'cart',
+        lastOrderNo: null,
+        ownerSearch: '',
+        checkoutDraft: { retailerName: '', mobile: '', city: '', address: '', advance: '0' }
+      };
+
+      function getQty(code) { return ui.cardQty[code] !== undefined ? ui.cardQty[code] : 10; }
+
+      function renderTextileSVG(p, widthPx) {
+        var w = widthPx || 215;
+        var h = Math.round(w * 0.65);
+        var uid = p.code + '-' + Math.floor(Math.random() * 100000);
+        var isDohar = p.category === 'Dohar';
+        if (isDohar) {
+          return (
+            '<svg width="' + w + '" height="' + h + '" viewBox="0 0 240 156" aria-hidden="true">' +
+            '<defs><linearGradient id="dg-' + uid + '" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="' + p.c1 + '"/><stop offset="100%" stop-color="' + p.c2 + '"/></linearGradient>' +
+            '<filter id="df-' + uid + '" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0E172B" flood-opacity="0.3"/></filter></defs>' +
+            '<rect x="26" y="28" width="188" height="104" rx="14" fill="' + p.c2 + '" filter="url(#df-' + uid + ')"/>' +
+            '<rect x="18" y="18" width="192" height="106" rx="14" fill="url(#dg-' + uid + ')" stroke="' + p.accent + '" stroke-width="1.6"/>' +
+            '<rect x="28" y="28" width="172" height="86" rx="8" fill="none" stroke="' + p.accent + '" stroke-width="1" stroke-dasharray="4 3" opacity="0.78"/>' +
+            '<circle cx="72" cy="70" r="14" fill="none" stroke="' + p.accent + '" stroke-width="1.3" opacity="0.8"/>' +
+            '<circle cx="72" cy="70" r="5" fill="' + p.accent + '" opacity="0.8"/>' +
+            '<circle cx="120" cy="70" r="18" fill="none" stroke="' + p.accent + '" stroke-width="1.5" opacity="0.9"/>' +
+            '<polygon points="120,56 125,65 134,70 125,75 120,84 115,75 106,70 115,65" fill="' + p.accent + '" opacity="0.85"/>' +
+            '<circle cx="168" cy="70" r="14" fill="none" stroke="' + p.accent + '" stroke-width="1.3" opacity="0.8"/>' +
+            '<circle cx="168" cy="70" r="5" fill="' + p.accent + '" opacity="0.8"/>' +
+            '<rect x="18" y="106" width="192" height="12" rx="5" fill="' + p.accent + '" opacity="0.85"/>' +
+            '</svg>'
+          );
+        }
+        return (
+          '<svg width="' + w + '" height="' + h + '" viewBox="0 0 240 156" aria-hidden="true">' +
+          '<defs><linearGradient id="bg-' + uid + '" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="' + p.c1 + '"/><stop offset="100%" stop-color="' + p.c2 + '"/></linearGradient>' +
+          '<filter id="bf-' + uid + '" x="-10%" y="-10%" width="125%" height="125%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0E172B" flood-opacity="0.3"/></filter></defs>' +
+          '<rect x="20" y="20" width="160" height="106" rx="12" fill="url(#bg-' + uid + ')" stroke="' + p.accent + '" stroke-width="1.5" filter="url(#bf-' + uid + ')"/>' +
+          '<rect x="30" y="30" width="140" height="86" rx="7" fill="none" stroke="' + p.accent + '" stroke-width="1" stroke-dasharray="3 3" opacity="0.72"/>' +
+          '<path d="M55 56 Q70 42 85 56 Q70 70 55 56 Z M105 56 Q120 42 135 56 Q120 70 105 56 Z M80 86 Q95 72 110 86 Q95 100 80 86 Z" fill="' + p.accent + '" opacity="0.78"/>' +
+          // Matching 2 pillow covers stacked on right
+          '<rect x="150" y="34" width="66" height="44" rx="8" fill="' + p.c1 + '" stroke="' + p.accent + '" stroke-width="1.4"/>' +
+          '<rect x="157" y="41" width="52" height="30" rx="5" fill="none" stroke="' + p.accent + '" stroke-width="1" opacity="0.75"/>' +
+          '<rect x="156" y="84" width="66" height="44" rx="8" fill="' + p.c2 + '" stroke="' + p.accent + '" stroke-width="1.4"/>' +
+          '<circle cx="189" cy="106" r="7" fill="' + p.accent + '" opacity="0.82"/>' +
+          '</svg>'
+        );
+      }
+
+      function showToast(msg, type) {
+        var box = document.getElementById('toast-container');
+        var el = document.createElement('div');
+        el.className = 'toast ' + (type || 'success');
+        el.textContent = msg;
+        box.appendChild(el);
+        setTimeout(function () {
+          el.style.opacity = '0';
+          el.style.transition = 'opacity 0.25s';
+          setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 250);
+        }, 3000);
+      }
+
+      function updateCartBadge() {
+        var count = ui.cart.reduce(function (s, i) { return s + i.qty; }, 0);
+        document.getElementById('cart-badge').textContent = String(count);
+      }
+
+      function setView(v) {
+        ui.view = v;
+        document.getElementById('tab-customer').classList.toggle('active', v === 'customer');
+        document.getElementById('tab-owner').classList.toggle('active', v === 'owner');
+        document.getElementById('customer-view').classList.toggle('hidden', v !== 'customer');
+        document.getElementById('owner-view').classList.toggle('hidden', v !== 'owner');
+        if (v === 'customer') renderCustomerView();
+        else renderOwnerView();
+      }
+
+      function openModal(title, bodyHTML, footerHTML) {
+        document.getElementById('modal-title').textContent = title;
+        document.getElementById('modal-body').innerHTML = bodyHTML;
+        document.getElementById('modal-footer').innerHTML = footerHTML || '';
+        document.getElementById('modal-backdrop').classList.remove('hidden');
+      }
+      function closeModal() { document.getElementById('modal-backdrop').classList.add('hidden'); }
+
+      function openDrawer(mode) {
+        if (mode) ui.drawerMode = mode;
+        renderDrawer();
+        document.getElementById('drawer-backdrop').classList.remove('hidden');
+      }
+      function closeDrawer() { document.getElementById('drawer-backdrop').classList.add('hidden'); }
+
+      function statusBadgeClass(st) {
+        if (st === 'New Order') return 'badge-new';
+        if (st === 'Confirmed') return 'badge-confirmed';
+        if (st === 'Packed') return 'badge-packed';
+        if (st === 'Dispatched') return 'badge-dispatched';
+        return 'badge-delivered';
+      }
+
+      // ==================== RETAILER WEBSITE ====================
+      function renderCustomerView() {
+        var root = document.getElementById('customer-view');
+        var p1 = state.products[0], p2 = state.products[6], p3 = state.products[1];
+
+        root.innerHTML =
+          '<section class="hero">' +
+          '<svg class="hero-mandala" width="380" height="380" viewBox="0 0 200 200" fill="none" aria-hidden="true">' +
+          '<circle cx="100" cy="100" r="90" stroke="#C89632" stroke-width="1.4" stroke-dasharray="4 4"/>' +
+          '<circle cx="100" cy="100" r="66" stroke="#C89632" stroke-width="1.1"/>' +
+          '<polygon points="100,16 120,80 184,100 120,120 100,184 80,120 16,100 80,80" stroke="#E4B95B" stroke-width="1.2"/>' +
+          '</svg>' +
+          '<div class="container hero-grid">' +
+          '<div>' +
+          '<span class="hero-pill">Jaipur Mill Direct &bull; Wholesale B2B Portal</span>' +
+          '<h1 class="hero-title">Authentic Sanganeri Bedsheets &amp; Mulmul Dohars at Factory Rates</h1>' +
+          '<p class="hero-sub">Live Jaipur mill stock, instant MOQ ordering, and same-day transport dispatch for retailers across India.</p>' +
+          '<div class="hero-btns">' +
+          '<button id="btn-browse" class="btn btn-gold" type="button">Browse Collection</button>' +
+          '<button id="btn-how-works" class="btn btn-outline-light" type="button">How Ordering Works</button>' +
+          '</div>' +
+          '<div class="hero-stats">' +
+          '<div class="hero-stat-box"><div class="hero-stat-num">210–260 TC</div><div class="hero-stat-lbl">Pure Jaipur Cotton</div></div>' +
+          '<div class="hero-stat-box"><div class="hero-stat-num">MOQ 10 pcs</div><div class="hero-stat-lbl">Per Design Wholesale</div></div>' +
+          '<div class="hero-stat-box"><div class="hero-stat-num">24h Dispatch</div><div class="hero-stat-lbl">PAN India Transport</div></div>' +
+          '</div>' +
+          '</div>' +
+          '<div class="hero-stage" aria-hidden="true">' +
+          '<div class="stage-L">' + renderTextileSVG(p3, 185) + '</div>' +
+          '<div class="stage-R">' + renderTextileSVG(p2, 185) + '</div>' +
+          '<div class="stage-C">' + renderTextileSVG(p1, 235) + '</div>' +
+          '<div class="stage-badge">Handblock Sanganeri &amp; Bagru Weaves</div>' +
+          '</div>' +
+          '</div>' +
+          '</section>' +
+
+          '<div class="marquee-bar" aria-hidden="true"><div class="marquee-track">' +
+          '<span>Sanganeri Handblock Bedsheets &bull; 3-Layer Mulmul Dohars &bull; Direct Jaipur Mill Pricing &bull; GST Billing &amp; PAN India Transport</span>' +
+          '<span>Sanganeri Handblock Bedsheets &bull; 3-Layer Mulmul Dohars &bull; Direct Jaipur Mill Pricing &bull; GST Billing &amp; PAN India Transport</span>' +
+          '</div></div>' +
+
+          '<section id="catalogue-sec" class="container">' +
+          '<div class="section-head">' +
+          '<div class="section-eyebrow">Wholesale Catalogue</div>' +
+          '<h2 class="section-title">Bedsheets &amp; Handblock Dohars</h2>' +
+          '</div>' +
+
+          '<div class="filter-card">' +
+          '<div class="chips-row" id="cat-chips">' +
+          ['All', 'Bedsheet', 'Dohar'].map(function (c) {
+            return '<button class="chip-btn ' + (ui.catFilter === c ? 'active' : '') + '" data-cat="' + c + '" type="button">' + c + '</button>';
+          }).join('') +
+          '</div>' +
+          '<div class="search-box">' +
+          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>' +
+          '<input id="prod-search" class="form-control" type="text" placeholder="Search design, code, or motif…" value="' + esc(ui.searchProduct) + '">' +
+          '</div>' +
+          '<div id="prod-count" style="font-weight:700;color:var(--indigo-deep);"></div>' +
+          '</div>' +
+
+          '<div id="product-grid" class="product-grid"></div>' +
+          '</section>' +
+
+          '<section class="craft-band"><div class="container">' +
+          '<div class="section-head" style="margin-top:0;"><div class="section-eyebrow">Why Retailers Choose Us</div><h2 class="section-title">Jaipur Heritage, Built for Modern Trade</h2></div>' +
+          '<div class="craft-grid">' +
+          '<div class="craft-card"><h3 style="margin:0 0 6px;font-size:21px;color:var(--indigo-deep);">Fast-Colour Prints</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Vat-dyed Sanganeri and Bagru cotton prints that retain vibrancy wash after wash.</p></div>' +
+          '<div class="craft-card"><h3 style="margin:0 0 6px;font-size:21px;color:var(--indigo-deep);">Live Mill Stock</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">No waiting on WhatsApp replies — see real-time piece counts before booking.</p></div>' +
+          '<div class="craft-card"><h3 style="margin:0 0 6px;font-size:21px;color:var(--indigo-deep);">5% GST Billing</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Instant formal tax invoices with advance &amp; balance tracking for every order.</p></div>' +
+          '<div class="craft-card"><h3 style="margin:0 0 6px;font-size:21px;color:var(--indigo-deep);">PAN India Transport</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Bales dispatched across Indore, Hyderabad, Ahmedabad, Delhi, and Pune.</p></div>' +
+          '</div></div></section>' +
+
+          '<footer class="footer-band"><div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;align-items:center;">' +
+          '<div><div style="font-family:\'Cormorant Garamond\',serif;font-size:24px;font-weight:700;color:#FCF8F1;">Arora Textiles, Jaipur</div><div style="font-size:12px;">Johari Bazar &amp; Sanganer Industrial Area, Jaipur, Rajasthan</div></div>' +
+          '<div style="font-size:12.5px;">Wholesale Bedsheets &amp; Dohars &bull; GST 5% Billing &bull; PAN India Logistics</div>' +
+          '</div></footer>';
+
+        document.getElementById('btn-browse').addEventListener('click', function () {
+          var el = document.getElementById('catalogue-sec');
+          if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth' });
+        });
+        document.getElementById('btn-how-works').addEventListener('click', function () {
+          openModal(
+            'How Wholesale Ordering Works',
+            '<div style="display:grid;gap:10px;">' +
+            '<div style="padding:10px;background:var(--bg-ivory);border-radius:10px;"><strong>1. Pick Bedsheets or Dohars</strong> — Filter by category and check live stock.</div>' +
+            '<div style="padding:10px;background:var(--bg-ivory);border-radius:10px;"><strong>2. Set Quantity (Min MOQ 10 pcs)</strong> — Add designs to your wholesale cart.</div>' +
+            '<div style="padding:10px;background:var(--bg-ivory);border-radius:10px;"><strong>3. Submit Retailer Details</strong> — Order lands immediately in Arora Textiles Owner Dashboard.</div>' +
+            '<div style="padding:10px;background:var(--bg-ivory);border-radius:10px;"><strong>4. Billing &amp; Dispatch</strong> — GST 5% bill generated and tracked to delivery.</div>' +
+            '</div>',
+            '<button class="btn btn-primary" id="how-ok" type="button">Got it</button>'
+          );
+          document.getElementById('how-ok').addEventListener('click', closeModal);
+        });
+
+        root.querySelectorAll('[data-cat]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            ui.catFilter = b.getAttribute('data-cat');
+            root.querySelectorAll('[data-cat]').forEach(function (c) { c.classList.toggle('active', c.getAttribute('data-cat') === ui.catFilter); });
+            renderProductGrid();
+          });
+        });
+
+        document.getElementById('prod-search').addEventListener('input', function (e) {
+          ui.searchProduct = e.target.value;
+          renderProductGrid();
+        });
+
+        renderProductGrid();
+      }
+
+      function renderProductGrid() {
+        var grid = document.getElementById('product-grid');
+        var countEl = document.getElementById('prod-count');
+        if (!grid) return;
+
+        var q = ui.searchProduct.trim().toLowerCase();
+        var list = state.products.filter(function (p) {
+          if (ui.catFilter !== 'All' && p.category !== ui.catFilter) return false;
+          if (q) {
+            return p.name.toLowerCase().includes(q) || p.code.toLowerCase().includes(q) || p.motif.toLowerCase().includes(q);
+          }
+          return true;
+        });
+
+        if (countEl) countEl.textContent = 'Showing ' + list.length + ' design' + (list.length === 1 ? '' : 's');
+
+        grid.innerHTML = list.map(function (p, idx) {
+          var qty = getQty(p.code);
+          var lowStock = p.stock < 100;
+          var belowMoq = qty < p.moq;
+          var overStock = qty > p.stock;
+          var warn = belowMoq ? ('Minimum MOQ is ' + p.moq + ' pcs') : (overStock ? ('Only ' + p.stock + ' pcs in stock') : '');
+
+          return (
+            '<article class="product-card" data-pcode="' + p.code + '" style="animation-delay:' + (idx * 45) + 'ms;">' +
+            '<div class="art-stage" style="background:linear-gradient(135deg,' + p.c1 + ',' + p.c2 + ');">' +
+            '<div class="art-sheen"></div>' +
+            '<span class="code-tag">' + esc(p.code) + '</span>' +
+            '<span class="badge ' + (lowStock ? 'badge-red' : 'badge-green') + ' stock-pill-top">Stock: ' + p.stock + '</span>' +
+            '<div class="art-svg-wrap">' + renderTextileSVG(p, 200) + '</div>' +
+            '</div>' +
+            '<div class="card-body">' +
+            '<div class="card-cat">' + esc(p.category) + ' &bull; ' + esc(p.motif) + '</div>' +
+            '<h3 class="card-name">' + esc(p.name) + '</h3>' +
+            '<div class="card-fabric">' + esc(p.fabric) + '</div>' +
+            '<div class="card-price-row">' +
+            '<span class="price-val">' + fmtINR(p.price) + '<span style="font-size:11.5px;font-weight:500;color:var(--ink-muted);">/pc</span></span>' +
+            '<span class="moq-tag">MOQ: ' + p.moq + ' pcs</span>' +
+            '</div>' +
+            '<div class="card-foot">' +
+            '<div class="stepper">' +
+            '<button class="step-btn" data-qdec="' + p.code + '" type="button">&minus;</button>' +
+            '<input class="step-input" id="qinp-' + p.code + '" data-qinp="' + p.code + '" type="number" min="1" value="' + qty + '">' +
+            '<button class="step-btn" data-qinc="' + p.code + '" type="button">+</button>' +
+            '</div>' +
+            '<button class="btn btn-primary btn-sm" data-add="' + p.code + '" type="button">Add to Cart</button>' +
+            '</div>' +
+            '<div class="warn-line" id="warn-' + p.code + '">' + esc(warn) + '</div>' +
+            '</div>' +
+            '</article>'
+          );
+        }).join('');
+
+        grid.querySelectorAll('[data-qdec]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var code = b.getAttribute('data-qdec');
+            ui.cardQty[code] = Math.max(1, getQty(code) - 1);
+            renderProductGrid();
+          });
+        });
+        grid.querySelectorAll('[data-qinc]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var code = b.getAttribute('data-qinc');
+            ui.cardQty[code] = getQty(code) + 1;
+            renderProductGrid();
+          });
+        });
+        grid.querySelectorAll('[data-qinp]').forEach(function (inp) {
+          inp.addEventListener('input', function () {
+            var code = inp.getAttribute('data-qinp');
+            var val = Math.max(0, Math.floor(Number(inp.value) || 0));
+            ui.cardQty[code] = val;
+            var prod = state.products.find(function (x) { return x.code === code; });
+            var warnEl = document.getElementById('warn-' + code);
+            if (prod && warnEl) {
+              warnEl.textContent = val < prod.moq ? ('Minimum MOQ is ' + prod.moq + ' pcs') : (val > prod.stock ? ('Only ' + prod.stock + ' pcs in stock') : '');
+            }
+          });
+        });
+        grid.querySelectorAll('[data-add]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var code = b.getAttribute('data-add');
+            var prod = state.products.find(function (x) { return x.code === code; });
+            var qty = getQty(code);
+            if (!prod) return;
+            if (qty < prod.moq) {
+              var w = document.getElementById('warn-' + code);
+              if (w) w.textContent = 'Minimum MOQ is ' + prod.moq + ' pcs — cannot add below MOQ';
+              showToast('Minimum MOQ for ' + prod.name + ' is ' + prod.moq + ' pcs', 'error');
+              return;
+            }
+            if (qty > prod.stock) {
+              showToast('Only ' + prod.stock + ' pcs available in stock', 'error');
+              return;
+            }
+            var ex = ui.cart.find(function (c) { return c.code === code; });
+            if (ex) ex.qty += qty;
+            else ui.cart.push({ code: prod.code, name: prod.name, price: prod.price, qty: qty });
+            updateCartBadge();
+            showToast(prod.name + ' (×' + qty + ') added to cart', 'success');
+          });
+        });
+      }
+
+      // ==================== CART & CHECKOUT DRAWER ====================
+      function renderDrawer() {
+        var title = document.getElementById('drawer-title');
+        var sub = document.getElementById('drawer-sub');
+        var body = document.getElementById('drawer-body');
+        var totalPcs = ui.cart.reduce(function (s, i) { return s + i.qty; }, 0);
+        var subtotal = ui.cart.reduce(function (s, i) { return s + i.qty * i.price; }, 0);
+        var gst = Math.round(subtotal * 0.05);
+        var grand = subtotal + gst;
+
+        if (ui.drawerMode === 'success' && ui.lastOrderNo) {
+          var ord = state.orders.find(function (o) { return o.orderNo === ui.lastOrderNo; });
+          title.textContent = 'Order Confirmed!';
+          sub.textContent = ord.orderNo;
+          body.innerHTML =
+            '<div style="background:var(--green-soft);border:1px solid #86EFAC;border-radius:14px;padding:16px;margin-bottom:14px;">' +
+            '<div style="font-size:11.5px;font-weight:700;color:var(--green);text-transform:uppercase;">Wholesale Order Received</div>' +
+            '<h3 style="margin:4px 0;font-size:26px;">' + esc(ord.orderNo) + '</h3>' +
+            '<p style="margin:0;color:var(--green);font-weight:600;">Order confirmed for ' + esc(ord.retailerName + ', ' + ord.city) + '. Stock updated automatically.</p>' +
+            '</div>' +
+            '<div class="panel" style="box-shadow:none;padding:14px;">' +
+            ord.items.map(function (it) {
+              return '<div style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);"><span>' + esc(it.name) + ' &times; ' + it.qty + '</span><strong>' + fmtINR(it.amount) + '</strong></div>';
+            }).join('') +
+            '<div style="display:flex;justify-content:space-between;padding:6px 0;"><span>Subtotal</span><strong>' + fmtINR(ord.amount) + '</strong></div>' +
+            '<div style="display:flex;justify-content:space-between;padding:4px 0;"><span>GST (5%)</span><strong>' + fmtINR(Math.round(ord.amount * 0.05)) + '</strong></div>' +
+            '<div style="display:flex;justify-content:space-between;padding-top:8px;border-top:2px solid var(--indigo);font-size:16px;font-weight:800;"><span>Grand Total</span><span>' + fmtINR(ord.amount + Math.round(ord.amount * 0.05)) + '</span></div>' +
+            '</div>' +
+            '<div style="display:flex;gap:10px;margin-top:14px;">' +
+            '<button class="btn btn-outline" id="drw-cont" type="button" style="flex:1;">Continue Shopping</button>' +
+            '<button class="btn btn-primary" id="drw-goto-owner" type="button" style="flex:1;">Open Owner Dashboard</button>' +
+            '</div>';
+
+          document.getElementById('drw-cont').addEventListener('click', function () { ui.drawerMode = 'cart'; closeDrawer(); });
+          document.getElementById('drw-goto-owner').addEventListener('click', function () { ui.drawerMode = 'cart'; closeDrawer(); setView('owner'); });
+          return;
+        }
+
+        if (ui.drawerMode === 'checkout') {
+          var cd = ui.checkoutDraft;
+          title.textContent = 'Retailer Checkout';
+          sub.textContent = totalPcs + ' pcs • Subtotal ' + fmtINR(subtotal);
+          body.innerHTML =
+            '<form id="co-form" novalidate>' +
+            '<div class="form-grid">' +
+            '<div class="form-group full"><label class="form-label" for="co-ret">Retailer / Shop Name *</label><input id="co-ret" class="form-control" type="text" placeholder="e.g. Test Retailer" value="' + esc(cd.retailerName) + '"><div id="co-ret-err" class="field-error"></div></div>' +
+            '<div class="form-group"><label class="form-label" for="co-mob">Mobile (10 digits) *</label><input id="co-mob" class="form-control" type="tel" maxlength="10" placeholder="9829011223" value="' + esc(cd.mobile) + '"><div id="co-mob-err" class="field-error"></div></div>' +
+            '<div class="form-group"><label class="form-label" for="co-city">City *</label><input id="co-city" class="form-control" type="text" placeholder="e.g. Jaipur" value="' + esc(cd.city) + '"><div id="co-city-err" class="field-error"></div></div>' +
+            '<div class="form-group full"><label class="form-label" for="co-addr">Delivery Address *</label><input id="co-addr" class="form-control" type="text" placeholder="Shop / Market Address" value="' + esc(cd.address) + '"><div id="co-addr-err" class="field-error"></div></div>' +
+            '<div class="form-group full"><label class="form-label" for="co-adv">Advance Paid (₹)</label><input id="co-adv" class="form-control" type="number" min="0" value="' + esc(cd.advance) + '"></div>' +
+            '</div>' +
+            '<div style="margin:14px 0;padding:12px;background:var(--bg-ivory);border-radius:10px;border:1px solid var(--border);font-size:13px;">' +
+            '<div style="display:flex;justify-content:space-between;"><span>Subtotal</span><strong>' + fmtINR(subtotal) + '</strong></div>' +
+            '<div style="display:flex;justify-content:space-between;"><span>GST (5%)</span><strong>' + fmtINR(gst) + '</strong></div>' +
+            '<div style="display:flex;justify-content:space-between;font-weight:800;font-size:15px;margin-top:4px;"><span>Grand Total</span><span>' + fmtINR(grand) + '</span></div>' +
+            '</div>' +
+            '<div style="display:flex;gap:10px;">' +
+            '<button class="btn btn-outline" id="co-back" type="button">Back</button>' +
+            '<button class="btn btn-primary" id="co-submit" type="submit" style="flex:1;">Submit Wholesale Order</button>' +
+            '</div>' +
+            '</form>';
+
+          document.getElementById('co-back').addEventListener('click', function () { ui.drawerMode = 'cart'; renderDrawer(); });
+          document.getElementById('co-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var rName = document.getElementById('co-ret').value.trim();
+            var mob = document.getElementById('co-mob').value.trim();
+            var city = document.getElementById('co-city').value.trim();
+            var addr = document.getElementById('co-addr').value.trim();
+            var adv = Math.max(0, Number(document.getElementById('co-adv').value) || 0);
+
+            function setErr(id, msg) {
+              document.getElementById(id).classList.toggle('invalid', !!msg);
+              document.getElementById(id + '-err').textContent = msg || '';
+            }
+            var ok = true;
+            if (!rName) { setErr('co-ret', 'Retailer name is required'); ok = false; } else setErr('co-ret', '');
+            if (!/^\d{10}$/.test(mob)) { setErr('co-mob', 'Enter a valid 10-digit mobile number'); ok = false; } else setErr('co-mob', '');
+            if (!city) { setErr('co-city', 'City is required'); ok = false; } else setErr('co-city', '');
+            if (!addr) { setErr('co-addr', 'Address is required'); ok = false; } else setErr('co-addr', '');
+            if (!ok) { showToast('Please fix highlighted fields', 'error'); return; }
+
+            var orderNo = 'AT-ORD-' + String(state.nextOrderSeq++).padStart(3, '0');
+            var items = ui.cart.map(function (c) {
+              var prod = state.products.find(function (p) { return p.code === c.code; });
+              if (prod) prod.stock = Math.max(0, prod.stock - c.qty);
+              return { code: c.code, name: c.name, qty: c.qty, rate: c.price, amount: c.qty * c.price };
+            });
+            var itemLabel = items.map(function (i) { return i.qty + ' pcs ' + i.name; }).join(', ');
+            var newOrd = {
+              orderNo: orderNo,
+              date: TODAY,
+              retailerName: rName,
+              mobile: mob,
+              city: city,
+              address: addr,
+              items: items,
+              qtyTotal: totalPcs,
+              itemLabel: itemLabel,
+              amount: subtotal,
+              advance: adv,
+              balance: Math.max(0, subtotal - adv),
+              status: 'New Order',
+              isNew: true,
+              statusAnimated: false
+            };
+
+            state.orders.unshift(newOrd);
+            ui.cart = [];
+            ui.lastOrderNo = orderNo;
+            ui.drawerMode = 'success';
+            ui.checkoutDraft = { retailerName: '', mobile: '', city: '', address: '', advance: '0' };
+            updateCartBadge();
+            showToast('Order ' + orderNo + ' placed!', 'success');
+            if (ui.view === 'customer') renderProductGrid();
+            else renderOwnerView();
+            renderDrawer();
+          });
+          return;
+        }
+
+        // Cart view
+        title.textContent = 'Wholesale Cart';
+        sub.textContent = totalPcs + ' pcs selected';
+        body.innerHTML =
+          (ui.cart.length ? ui.cart.map(function (it) {
+            return (
+              '<div style="padding:12px;border:1px solid var(--border);border-radius:12px;margin-bottom:10px;background:var(--bg-ivory);">' +
+              '<div style="display:flex;justify-content:space-between;"><strong>' + esc(it.name) + '</strong><strong>' + fmtINR(it.qty * it.price) + '</strong></div>' +
+              '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">' +
+              '<span style="font-size:12px;color:var(--ink-muted);">' + it.qty + ' pcs &times; ' + fmtINR(it.price) + '</span>' +
+              '<button class="btn btn-xs btn-outline" data-crem="' + it.code + '" type="button" style="color:var(--red);">Remove</button>' +
+              '</div></div>'
+            );
+          }).join('') : '<div style="text-align:center;padding:36px 10px;color:var(--ink-muted);">Your wholesale cart is empty.</div>') +
+          '<div style="border-top:1px solid var(--border);padding-top:14px;margin-top:12px;">' +
+          '<div style="display:flex;justify-content:space-between;margin-bottom:4px;"><span>Subtotal</span><strong>' + fmtINR(subtotal) + '</strong></div>' +
+          '<div style="display:flex;justify-content:space-between;margin-bottom:6px;"><span>Est. GST (5%)</span><strong>' + fmtINR(gst) + '</strong></div>' +
+          '<div style="display:flex;justify-content:space-between;padding-top:8px;border-top:2px solid var(--indigo);font-size:16px;font-weight:800;"><span>Total with GST</span><span>' + fmtINR(grand) + '</span></div>' +
+          '<button class="btn btn-primary" id="btn-go-checkout" type="button" style="width:100%;margin-top:14px;" ' + (ui.cart.length === 0 ? 'disabled' : '') + '>Proceed to Checkout</button>' +
+          '</div>';
+
+        body.querySelectorAll('[data-crem]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var code = b.getAttribute('data-crem');
+            ui.cart = ui.cart.filter(function (x) { return x.code !== code; });
+            updateCartBadge();
+            renderDrawer();
+          });
+        });
+        document.getElementById('btn-go-checkout').addEventListener('click', function () {
+          if (!ui.cart.length) return;
+          ui.drawerMode = 'checkout';
+          renderDrawer();
+        });
+      }
+
+      // ==================== OWNER DASHBOARD ====================
+      function renderOwnerView() {
+        var root = document.getElementById('owner-view');
+        var totalOrders = state.orders.length;
+        var totalValue = state.orders.reduce(function (s, o) { return s + o.amount; }, 0);
+        var pendingOrders = state.orders.filter(function (o) { return o.status === 'New Order' || o.status === 'Confirmed' || o.status === 'Packed'; }).length;
+        var lowStockList = state.products.filter(function (p) { return p.stock < 100; });
+
+        var q = ui.ownerSearch.trim().toLowerCase();
+        var filteredOrders = state.orders.filter(function (o) {
+          if (!q) return true;
+          return o.retailerName.toLowerCase().includes(q) || o.city.toLowerCase().includes(q) || o.orderNo.toLowerCase().includes(q);
+        });
+
+        root.innerHTML =
+          '<div class="container">' +
+          '<div style="margin-bottom:18px;">' +
+          '<h1 style="margin:0;font-size:32px;color:var(--indigo-deep);">Arora Textiles — Owner Management Suite</h1>' +
+          '<p style="margin:2px 0 0;color:var(--ink-muted);">Real-time wholesale orders, status workflow, GST billing &amp; mill stock control</p>' +
+          '</div>' +
+
+          '<div class="kpi-grid">' +
+          '<div class="kpi-card"><div class="kpi-lbl">Total Orders</div><div class="kpi-val">' + totalOrders + '</div><div class="kpi-sub">Connected to retailer site</div></div>' +
+          '<div class="kpi-card gold"><div class="kpi-lbl">Order Book Value</div><div class="kpi-val">' + fmtINR(totalValue) + '</div><div class="kpi-sub">Excl. 5% GST</div></div>' +
+          '<div class="kpi-card amber"><div class="kpi-lbl">In-Progress Orders</div><div class="kpi-val" style="color:var(--amber);">' + pendingOrders + '</div><div class="kpi-sub">New / Confirmed / Packed</div></div>' +
+          '<div class="kpi-card red"><div class="kpi-lbl">Low Stock (&lt; 100 pcs)</div><div class="kpi-val" style="color:var(--red);">' + lowStockList.length + '</div><div class="kpi-sub">' + (lowStockList.map(function (p) { return p.name; }).join(', ') || 'All healthy') + '</div></div>' +
+          '</div>' +
+
+          '<div class="panel">' +
+          '<div class="panel-head">' +
+          '<h2 class="panel-title">Wholesale Orders (' + filteredOrders.length + ')</h2>' +
+          '<input id="owner-ord-search" class="form-control" style="max-width:320px;" type="text" placeholder="Search by retailer, city, or order no…" value="' + esc(ui.ownerSearch) + '">' +
+          '</div>' +
+          '<div class="table-wrap"><table><thead><tr><th>Order No</th><th>Retailer &amp; City</th><th>Items</th><th>Amount</th><th>Advance</th><th>Balance</th><th>Status &amp; Flow</th><th>Bill</th></tr></thead><tbody>' +
+          (filteredOrders.length ? filteredOrders.map(function (o) {
+            var curIdx = STATUS_FLOW.indexOf(o.status);
+            var nextSt = curIdx >= 0 && curIdx < STATUS_FLOW.length - 1 ? STATUS_FLOW[curIdx + 1] : null;
+            return (
+              '<tr class="' + (o.isNew ? 'new-row' : '') + '">' +
+              '<td><strong>' + esc(o.orderNo) + '</strong><div style="font-size:11px;color:var(--ink-muted);">' + fmtDate(o.date) + '</div></td>' +
+              '<td><strong>' + esc(o.retailerName) + '</strong><div style="font-size:11.5px;color:var(--ink-muted);">' + esc(o.city) + ' &bull; ' + esc(o.mobile) + '</div></td>' +
+              '<td>' + esc(o.itemLabel) + '</td>' +
+              '<td><strong>' + fmtINR(o.amount) + '</strong></td>' +
+              '<td>' + fmtINR(o.advance) + '</td>' +
+              '<td style="color:' + (o.balance > 0 ? 'var(--red)' : 'var(--green)') + ';font-weight:700;">' + fmtINR(o.balance) + '</td>' +
+              '<td>' +
+              '<span class="badge ' + statusBadgeClass(o.status) + ' ' + (o.statusAnimated ? 'badge-pop' : '') + '">' + esc(o.status) + '</span>' +
+              '<div class="status-flow-wrap">' +
+              STATUS_FLOW.map(function (st) {
+                return '<button class="flow-btn ' + (o.status === st ? 'current' : '') + '" data-set-st="' + o.orderNo + '|' + st + '" type="button">' + st.replace(' Order', '') + '</button>';
+              }).join('') +
+              (nextSt ? '<button class="flow-btn" style="border-color:var(--teal);color:var(--teal);" data-set-st="' + o.orderNo + '|' + nextSt + '" type="button">Next &rarr;</button>' : '') +
+              '</div>' +
+              '</td>' +
+              '<td><button class="btn btn-primary btn-sm" data-gen-bill="' + o.orderNo + '" type="button">Generate Bill</button></td>' +
+              '</tr>'
+            );
+          }).join('') : '<tr><td colspan="8" style="text-align:center;color:var(--ink-muted);">No matching orders found.</td></tr>') +
+          '</tbody></table></div></div>' +
+
+          '<div class="panel">' +
+          '<div class="panel-head"><h2 class="panel-title">Live Mill Stock Table</h2><span style="font-size:12px;color:var(--red);font-weight:600;">Red warning shown when stock &lt; 100 pcs</span></div>' +
+          '<div class="table-wrap"><table><thead><tr><th>Code</th><th>Design Name</th><th>Category</th><th>Rate</th><th>Stock Left</th><th>Status</th></tr></thead><tbody>' +
+          state.products.map(function (p) {
+            var low = p.stock < 100;
+            return (
+              '<tr>' +
+              '<td><strong>' + esc(p.code) + '</strong></td>' +
+              '<td><strong>' + esc(p.name) + '</strong><div style="font-size:11.5px;color:var(--ink-muted);">' + esc(p.motif) + '</div></td>' +
+              '<td>' + esc(p.category) + '</td>' +
+              '<td>' + fmtINR(p.price) + '</td>' +
+              '<td><strong id="stk-left-' + p.code + '" style="color:' + (low ? 'var(--red)' : 'var(--ink)') + ';">' + p.stock + ' pcs</strong></td>' +
+              '<td>' + (low ? '<span class="badge badge-red">Low Stock (&lt;100)</span>' : '<span class="badge badge-green">In Stock</span>') + '</td>' +
+              '</tr>'
+            );
+          }).join('') +
+          '</tbody></table></div></div>' +
+          '</div>';
+
+        var sInp = document.getElementById('owner-ord-search');
+        sInp.addEventListener('input', function () {
+          ui.ownerSearch = sInp.value;
+          renderOwnerView();
+          var el = document.getElementById('owner-ord-search');
+          if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+        });
+
+        root.querySelectorAll('[data-set-st]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var parts = btn.getAttribute('data-set-st').split('|');
+            var ord = state.orders.find(function (x) { return x.orderNo === parts[0]; });
+            if (!ord) return;
+            ord.status = parts[1];
+            ord.statusAnimated = true;
+            showToast(ord.orderNo + ' moved to ' + parts[1], 'success');
+            renderOwnerView();
+          });
+        });
+
+        root.querySelectorAll('[data-gen-bill]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            openBillModal(btn.getAttribute('data-gen-bill'));
+          });
+        });
+      }
+
+      function openBillModal(orderNo) {
+        var o = state.orders.find(function (x) { return x.orderNo === orderNo; });
+        if (!o) return;
+        var billNo = o.orderNo.replace('AT-ORD-', 'AT-BILL-');
+        var subtotal = o.amount;
+        var gst = Math.round(subtotal * 0.05);
+        var grandTotal = subtotal + gst;
+        var balanceDue = Math.max(0, grandTotal - o.advance);
+
+        var billHTML =
+          '<div class="bill-paper">' +
+          '<div class="bill-header">' +
+          '<div style="font-family:\'Cormorant Garamond\',serif;font-size:26px;font-weight:700;color:var(--indigo-deep);">Arora Textiles, Jaipur</div>' +
+          '<div style="font-size:12px;color:var(--ink-muted);">Johari Bazar &amp; Sanganer Industrial Area, Jaipur &bull; GSTIN: 08AABCA4512J1Z4</div>' +
+          '</div>' +
+          '<div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:12px;">' +
+          '<div><strong>Bill No:</strong> ' + esc(billNo) + '<br><strong>Order No:</strong> ' + esc(o.orderNo) + '<br><strong>Date:</strong> ' + fmtDate(o.date) + '</div>' +
+          '<div style="text-align:right;"><strong>Retailer:</strong> ' + esc(o.retailerName) + '<br><strong>City:</strong> ' + esc(o.city) + '<br><strong>Mobile:</strong> ' + esc(o.mobile) + '</div>' +
+          '</div>' +
+          '<table><thead><tr><th>Item</th><th>Qty</th><th>Rate</th><th style="text-align:right;">Amount</th></tr></thead><tbody>' +
+          o.items.map(function (it) {
+            return '<tr><td><strong>' + esc(it.name) + '</strong><div style="font-size:11px;color:var(--ink-muted);">' + esc(it.code) + '</div></td><td>' + it.qty + '</td><td>' + fmtINR(it.rate) + '</td><td style="text-align:right;font-weight:700;">' + fmtINR(it.amount) + '</td></tr>';
+          }).join('') +
+          '</tbody></table>' +
+          '<div style="margin-top:12px;margin-left:auto;max-width:260px;font-size:13px;">' +
+          '<div style="display:flex;justify-content:space-between;padding:4px 0;"><span>Subtotal</span><span>' + fmtINR(subtotal) + '</span></div>' +
+          '<div style="display:flex;justify-content:space-between;padding:4px 0;"><span>GST (5%)</span><span>' + fmtINR(gst) + '</span></div>' +
+          '<div style="display:flex;justify-content:space-between;padding:8px 0 4px;border-top:2px solid var(--indigo);font-size:16px;font-weight:800;"><span>Grand Total</span><span>' + fmtINR(grandTotal) + '</span></div>' +
+          '<div style="display:flex;justify-content:space-between;padding:3px 0;color:var(--green);"><span>Advance Paid</span><span>' + fmtINR(o.advance) + '</span></div>' +
+          '<div style="display:flex;justify-content:space-between;padding:4px 0;color:var(--red);font-weight:700;"><span>Balance Due</span><span>' + fmtINR(balanceDue) + '</span></div>' +
+          '</div>' +
+          '<div style="margin-top:14px;padding-top:10px;border-top:2px dashed rgba(200,150,50,0.65);text-align:center;font-size:12px;color:var(--indigo-deep);font-weight:600;">Thank you for your wholesale business with Arora Textiles, Jaipur</div>' +
+          '</div>';
+
+        openModal(
+          'Tax Invoice — ' + billNo,
+          billHTML,
+          '<button class="btn btn-outline" id="m-bill-close" type="button">Close</button><button class="btn btn-primary" id="m-bill-print" type="button">Print</button>'
+        );
+        document.getElementById('m-bill-close').addEventListener('click', closeModal);
+        document.getElementById('m-bill-print').addEventListener('click', function () {
+          document.getElementById('print-area').innerHTML = billHTML;
+          setTimeout(function () { try { window.print(); } catch (e) {} }, 80);
+        });
+      }
+
+      function init() {
+        updateCartBadge();
+        renderCustomerView();
+        document.getElementById('tab-customer').addEventListener('click', function () { setView('customer'); });
+        document.getElementById('tab-owner').addEventListener('click', function () { setView('owner'); });
+        document.getElementById('btn-open-cart').addEventListener('click', function () { openDrawer('cart'); });
+        document.getElementById('modal-close').addEventListener('click', closeModal);
+        document.getElementById('modal-backdrop').addEventListener('click', function (e) { if (e.target.id === 'modal-backdrop') closeModal(); });
+        document.getElementById('drawer-close').addEventListener('click', closeDrawer);
+        document.getElementById('drawer-backdrop').addEventListener('click', function (e) { if (e.target.id === 'drawer-backdrop') closeDrawer(); });
+      }
+
+      document.addEventListener('DOMContentLoaded', init);
+    })();
+  </script>
+</body>
+</html>
