@@ -133,32 +133,56 @@
     var categories = ['All', 'Maheshwari Sarees', 'Chanderi Sarees', 'Suits'];
     var colours = ['All Colours', 'Maroon', 'Green', 'Mustard', 'Pink', 'Blue', 'Ivory'];
 
+    var showcase1 = state.designs[0]; // Maroon Maheshwari
+    var showcase2 = state.designs[5]; // Ivory Gold Chanderi
+    var showcase3 = state.designs[1]; // Bottle Green Maheshwari
+
     root.innerHTML =
       '<section class="hero-strip">' +
-      '<svg class="hero-motif-bg" width="320" height="320" viewBox="0 0 200 200" fill="none" aria-hidden="true">' +
-      '<circle cx="100" cy="100" r="88" stroke="#C9A227" stroke-width="1.5" stroke-dasharray="4 4"/>' +
-      '<circle cx="100" cy="100" r="64" stroke="#C9A227" stroke-width="1.2"/>' +
-      '<polygon points="100,18 122,78 182,100 122,122 100,182 78,122 18,100 78,78" stroke="#FDE68A" stroke-width="1.3" fill="none"/>' +
-      '<circle cx="100" cy="100" r="18" stroke="#C9A227" stroke-width="1.5"/>' +
+      '<svg class="hero-motif-bg" width="380" height="380" viewBox="0 0 200 200" fill="none" aria-hidden="true">' +
+      '<circle cx="100" cy="100" r="90" stroke="#C9A227" stroke-width="1.3" stroke-dasharray="4 4"/>' +
+      '<circle cx="100" cy="100" r="68" stroke="#C9A227" stroke-width="1.1"/>' +
+      '<polygon points="100,14 122,78 186,100 122,122 100,186 78,122 14,100 78,78" stroke="#FDE68A" stroke-width="1.2" fill="none"/>' +
+      '<circle cx="100" cy="100" r="22" stroke="#C9A227" stroke-width="1.4"/>' +
       '</svg>' +
-      '<div class="page-container hero-inner">' +
+      '<div class="page-container hero-grid">' +
       '<div>' +
       '<span class="hero-kicker">Indore Handloom Heritage &bull; Direct Loom Collection</span>' +
       '<h1 class="hero-heading">Order handloom sarees online — no need to DM for every design</h1>' +
-      '<p class="hero-subtext">Browse live Maheshwari &amp; Chanderi saree stock, check exact prices, and place retail or wholesale orders in seconds.</p>' +
+      '<p class="hero-subtext">Authentic Maheshwari &amp; Chanderi handloom weaves with live stock, transparent pricing, and instant order confirmation for retail &amp; wholesale buyers.</p>' +
       '<div class="hero-actions">' +
       '<button id="btn-browse-collection" class="btn btn-gold" type="button">Browse Collection</button>' +
       '<button id="btn-how-ordering-works" class="btn btn-outline-light" type="button">How Ordering Works</button>' +
       '</div>' +
-      '</div>' +
       '<div class="hero-badges">' +
-      '<div class="hero-seal"><div class="hero-seal-val">100% Pure</div><div class="hero-seal-lbl">Handloom Certified</div></div>' +
+      '<div class="hero-seal"><div class="hero-seal-val">100% Pure</div><div class="hero-seal-lbl">Handloom Silk &amp; Cotton</div></div>' +
       '<div class="hero-seal"><div class="hero-seal-val">PAN India</div><div class="hero-seal-lbl">Free Shipping &gt; ₹2,999</div></div>' +
+      '<div class="hero-seal"><div class="hero-seal-val">Retail + Bulk</div><div class="hero-seal-lbl">Direct Indore Looms</div></div>' +
+      '</div>' +
+      '</div>' +
+      '<div class="hero-stage" aria-hidden="true">' +
+      '<div class="stage-glow"></div>' +
+      '<div class="stage-saree-left">' + D.renderSareeArtSVG(showcase3, 185) + '</div>' +
+      '<div class="stage-saree-right">' + D.renderSareeArtSVG(showcase2, 185) + '</div>' +
+      '<div class="stage-saree-center">' + D.renderSareeArtSVG(showcase1, 240) + '</div>' +
+      '<div class="stage-caption">Pure Zari Temple Borders &bull; Indore</div>' +
       '</div>' +
       '</div>' +
       '</section>' +
 
+      '<div class="heritage-marquee" aria-hidden="true">' +
+      '<div class="marquee-track">' +
+      '<span>Maheshwari Silk-Cotton &bull; Narmada Zari Heritage &bull; Sheer Chanderi Tissue &bull; Direct from Indore Weavers &bull; Free PAN India Shipping above ₹2,999</span>' +
+      '<span>Maheshwari Silk-Cotton &bull; Narmada Zari Heritage &bull; Sheer Chanderi Tissue &bull; Direct from Indore Weavers &bull; Free PAN India Shipping above ₹2,999</span>' +
+      '</div>' +
+      '</div>' +
+
       '<section id="catalogue-section" class="page-container">' +
+      '<div class="section-head-center">' +
+      '<div class="section-eyebrow">Curated Handloom Catalogue</div>' +
+      '<h2 class="section-heading">Signature Sarees &amp; Unstitched Suit Sets</h2>' +
+      '</div>' +
+
       '<div class="filter-bar-card">' +
       '<div class="filter-top-row">' +
       '<div class="search-wrap">' +
@@ -192,7 +216,43 @@
       '</div>' +
 
       '<div id="product-grid" class="product-grid"></div>' +
-      '</section>';
+      '</section>' +
+
+      '<section class="craft-section">' +
+      '<div class="page-container">' +
+      '<div class="section-head-center" style="margin-top:0;">' +
+      '<div class="section-eyebrow">The Kamayani Promise</div>' +
+      '<h2 class="section-heading">Crafted on Traditional Pit Looms</h2>' +
+      '</div>' +
+      '<div class="craft-grid">' +
+      '<div class="craft-card"><div class="craft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.2L18.5 21 12 16.8 5.5 21l2-7.8L2 9h7z"/></svg></div><h3 style="margin:0 0 6px;font-size:20px;">Hand-Spun Zari</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Authentic reversible bugdi and leher borders woven with fine zari threads.</p></div>' +
+      '<div class="craft-card"><div class="craft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3 style="margin:0 0 6px;font-size:20px;">Featherlight Drape</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Breathable Maheshwari silk-cotton and sheer Chanderi suitable for every season.</p></div>' +
+      '<div class="craft-card"><div class="craft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div><h3 style="margin:0 0 6px;font-size:20px;">PAN India Express</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Dispatched within 24 hours via Blue Dart &amp; Delhivery with live tracking ID.</p></div>' +
+      '<div class="craft-card"><div class="craft-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3 style="margin:0 0 6px;font-size:20px;">Instant Confirmation</h3><p style="margin:0;font-size:13px;color:var(--ink-muted);">Order directly online and receive WhatsApp confirmation within 2 working hours.</p></div>' +
+      '</div>' +
+      '</div>' +
+      '</section>' +
+
+      '<section class="reviews-section">' +
+      '<div class="page-container">' +
+      '<div class="section-head-center" style="margin-top:0;">' +
+      '<div class="section-eyebrow">Trusted Across India</div>' +
+      '<h2 class="section-heading">Loved by Shoppers &amp; Boutiques</h2>' +
+      '</div>' +
+      '<div class="reviews-grid">' +
+      '<div class="review-card"><p style="margin:0 0 10px;font-style:italic;">"The Maroon Gold Border Maheshwari saree arrived in crisp handloom finish. Zero DM confusion and fast dispatch."</p><strong style="color:var(--maroon);">Priya Sharma &bull; Indore</strong></div>' +
+      '<div class="review-card"><p style="margin:0 0 10px;font-style:italic;">"Our boutique in Ujjain orders 10+ sarees together. Live stock visibility saves us hours every week."</p><strong style="color:var(--maroon);">Shree Vastra Bhandar &bull; Ujjain</strong></div>' +
+      '<div class="review-card"><p style="margin:0 0 10px;font-style:italic;">"Picked the Ivory Gold Chanderi for a wedding trousseau. Delicate zari work and genuine GST billing."</p><strong style="color:var(--maroon);">Anjali Gupta &bull; New Delhi</strong></div>' +
+      '</div>' +
+      '</div>' +
+      '</section>' +
+
+      '<footer class="site-footer">' +
+      '<div class="page-container footer-inner">' +
+      '<div><div style="font-family:\'Cormorant Garamond\',serif;font-size:24px;font-weight:700;color:#FFF8EE;">Kamayani</div><div style="font-size:12px;">Pure Handloom Maheshwari &amp; Chanderi &bull; Indore, Madhya Pradesh</div></div>' +
+      '<div style="font-size:12.5px;">PAN India Insured Shipping &bull; Retail &amp; Wholesale Orders &bull; GST Included in Price</div>' +
+      '</div>' +
+      '</footer>';
 
     document.getElementById('btn-browse-collection').addEventListener('click', function () {
       var el = document.getElementById('catalogue-section');
@@ -286,12 +346,13 @@
       var warnText = overStock ? ('Only ' + d.stock + ' available in stock') : '';
 
       return (
-        '<article class="product-card" data-card-code="' + d.code + '" style="animation-delay:' + (idx * 40) + 'ms;">' +
+        '<article class="product-card" data-card-code="' + d.code + '" style="animation-delay:' + (idx * 45) + 'ms;">' +
         '<div class="swatch-panel ' + (isIvory ? 'ivory-theme' : '') + '" data-open-detail="' + d.code + '" style="background:' + D.getGradientForColour(d.colour) + ';">' +
         '<div class="swatch-sheen"></div>' +
+        '<span class="swatch-code-tag">' + D.escapeHTML(d.code) + '</span>' +
         '<div class="stock-badge-float">' + stockBadgeHTML(d.stock) + '</div>' +
-        '<div class="swatch-code">' + D.escapeHTML(d.code) + '</div>' +
-        '<div class="swatch-sublabel">' + D.escapeHTML(d.colour) + '</div>' +
+        '<div class="swatch-art-wrap">' + D.renderSareeArtSVG(d, 210) + '</div>' +
+        '<div class="swatch-colour-pill">' + D.escapeHTML(d.colour) + '</div>' +
         '</div>' +
 
         '<div class="card-body">' +
@@ -381,10 +442,11 @@
     var lengthText = d.category === 'Suits' ? 'Top 2.5 m, Dupatta 2.5 m, Bottom 2.5 m' : '6.3 m with blouse piece';
 
     var body =
-      '<div class="swatch-panel ' + (isIvory ? 'ivory-theme' : '') + '" style="height:190px;border-radius:14px;margin-bottom:16px;cursor:default;background:' + D.getGradientForColour(d.colour) + ';">' +
+      '<div class="swatch-panel ' + (isIvory ? 'ivory-theme' : '') + '" style="height:206px;border-radius:14px;margin-bottom:16px;cursor:default;background:' + D.getGradientForColour(d.colour) + ';">' +
+      '<span class="swatch-code-tag">' + D.escapeHTML(d.code) + '</span>' +
       '<div class="stock-badge-float">' + stockBadgeHTML(d.stock) + '</div>' +
-      '<div class="swatch-code" style="font-size:36px;">' + D.escapeHTML(d.code) + '</div>' +
-      '<div class="swatch-sublabel">' + D.escapeHTML(d.colour) + ' &bull; ' + D.escapeHTML(d.category) + '</div>' +
+      '<div class="swatch-art-wrap">' + D.renderSareeArtSVG(d, 235) + '</div>' +
+      '<div class="swatch-colour-pill">' + D.escapeHTML(d.colour) + ' &bull; ' + D.escapeHTML(d.category) + '</div>' +
       '</div>' +
       '<p style="margin:0 0 14px;font-size:14.5px;color:var(--ink);">' + D.escapeHTML(d.description) + '</p>' +
       '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;background:var(--bg-cream);padding:14px;border-radius:12px;border:1px solid var(--border);font-size:13px;margin-bottom:14px;">' +
@@ -719,11 +781,31 @@
     var statuses = ['New', 'Confirmed', 'Packed', 'Dispatched', 'Delivered', 'Cancelled'];
     var ad = ui.addDesignDraft;
 
+    // Category revenue breakdown for Owner Analytics widget
+    var catSales = { 'Maheshwari Sarees': 0, 'Chanderi Sarees': 0, 'Suits': 0 };
+    var typeSales = { Retail: 0, Wholesale: 0 };
+    state.orders.forEach(function (o) {
+      if (o.status === 'Cancelled') return;
+      typeSales[o.customerType] = (typeSales[o.customerType] || 0) + o.total;
+      o.items.forEach(function (it) {
+        var des = state.designs.find(function (d) { return d.code === it.code; });
+        var cat = des ? des.category : 'Maheshwari Sarees';
+        catSales[cat] = (catSales[cat] || 0) + it.amount;
+      });
+    });
+    var maxCatSale = Math.max(catSales['Maheshwari Sarees'], catSales['Chanderi Sarees'], catSales['Suits'], 1);
+
     root.innerHTML =
       '<div class="page-container">' +
-      '<div style="margin-bottom:18px;">' +
-      '<h1 style="margin:0;font-size:30px;color:var(--maroon-deep);">Kamayani Owner Dashboard</h1>' +
-      '<p style="margin:2px 0 0;color:var(--ink-muted);">Live customer orders, billing, handloom inventory &amp; dispatch tracking</p>' +
+      '<div class="owner-hero-bar">' +
+      '<div>' +
+      '<h1 style="margin:0;font-size:32px;color:var(--maroon-deep);">Kamayani Management Suite</h1>' +
+      '<p style="margin:2px 0 0;color:var(--ink-muted);">Live customer orders, billing, handloom inventory &amp; PAN India dispatch</p>' +
+      '</div>' +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+      '<span class="badge badge-maroon" style="padding:6px 12px;">' + state.orders.length + ' Total Orders</span>' +
+      '<span class="badge badge-gold" style="padding:6px 12px;">' + state.designs.length + ' Active Designs</span>' +
+      '</div>' +
       '</div>' +
 
       '<div class="stats-grid">' +
@@ -731,6 +813,27 @@
       '<div class="stat-card gold"><div class="stat-label">Today\'s Sales</div><div id="stat-today-sales" class="stat-value" style="color:var(--maroon);">' + D.formatINR(todaySales) + '</div><div class="stat-sub">Sum of today\'s orders</div></div>' +
       '<div class="stat-card amber"><div class="stat-label">Pending Orders</div><div id="stat-pending-orders" class="stat-value" style="color:var(--amber);">' + pendingCount + '</div><div class="stat-sub">New + Confirmed</div></div>' +
       '<div class="stat-card green"><div class="stat-label">Low Stock Designs (&le; 3)</div><div id="stat-low-stock" class="stat-value" style="color:var(--red);">' + lowStockDesigns.length + '</div><div id="stat-low-codes" class="stat-sub">' + (lowCodes || 'All designs stocked') + '</div></div>' +
+      '</div>' +
+
+      '<div class="analytics-grid">' +
+      '<div class="panel-card" style="margin-bottom:0;">' +
+      '<div class="panel-head"><h2 class="panel-title">Sales by Handloom Category</h2><span style="font-size:12px;color:var(--ink-muted);">All non-cancelled orders</span></div>' +
+      [
+        { label: 'Maheshwari Sarees', val: catSales['Maheshwari Sarees'], color: '#7B1E2B' },
+        { label: 'Chanderi Sarees', val: catSales['Chanderi Sarees'], color: '#C9A227' },
+        { label: 'Suit Sets', val: catSales['Suits'], color: '#166534' }
+      ].map(function (row) {
+        var pct = Math.round((row.val / maxCatSale) * 100);
+        return '<div class="metric-bar-row"><div class="metric-bar-head"><span>' + row.label + '</span><strong>' + D.formatINR(row.val) + '</strong></div><div class="metric-bar-track"><div class="metric-bar-fill" style="width:' + pct + '%;background:' + row.color + ';"></div></div></div>';
+      }).join('') +
+      '</div>' +
+      '<div class="panel-card" style="margin-bottom:0;">' +
+      '<div class="panel-head"><h2 class="panel-title">Retail vs Wholesale</h2></div>' +
+      '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">' +
+      '<div style="padding:14px;background:var(--bg-cream);border-radius:12px;border:1px solid var(--border);"><div style="font-size:12px;color:var(--ink-muted);font-weight:600;">Retail Revenue</div><div style="font-family:\'Cormorant Garamond\',serif;font-size:26px;font-weight:700;color:var(--maroon-deep);">' + D.formatINR(typeSales.Retail) + '</div></div>' +
+      '<div style="padding:14px;background:var(--gold-soft);border-radius:12px;border:1px solid rgba(201,162,39,0.4);"><div style="font-size:12px;color:#8A690E;font-weight:600;">Wholesale Revenue</div><div style="font-family:\'Cormorant Garamond\',serif;font-size:26px;font-weight:700;color:var(--maroon-deep);">' + D.formatINR(typeSales.Wholesale) + '</div></div>' +
+      '</div>' +
+      '</div>' +
       '</div>' +
 
       '<div class="panel-card">' +
